@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+raw_publications.json
+enriched_publications.json
+.env
+.venv/
+.streamlit/secrets.toml
+pipeline_test/
